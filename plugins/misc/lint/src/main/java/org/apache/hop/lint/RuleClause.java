@@ -149,7 +149,7 @@ public class RuleClause {
             || condition == RuleCondition.MAX_COLLECTION_SIZE
             || condition == RuleCondition.MIN_COLLECTION_SIZE;
     return switch (kind) {
-        // A count is always there, and never reads as empty.
+      // A count is always there, and never reads as empty.
       case COUNT ->
           collection || condition == RuleCondition.NOT_NULL || condition == RuleCondition.NOT_EMPTY;
       case FLAG -> numeric || collection;

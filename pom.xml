@@ -208,7 +208,7 @@
         <swtbot.version>4.3.0</swtbot.version>
         <target.jdk.version>21</target.jdk.version>
         <tm4e.core.version>0.17.2</tm4e.core.version>
-        <ui.test.argLine></ui.test.argLine>
+        <ui.test.argLine/>
     </properties>
 
     <!--
@@ -677,16 +677,18 @@
             <plugin>
                 <groupId>com.diffplug.spotless</groupId>
                 <artifactId>spotless-maven-plugin</artifactId>
-                <version>2.43.0</version>
+                <version>3.10.3</version>
                 <configuration>
                     <skip>${spotless.skip}</skip>
                     <java>
                         <includes>
                             <include>src/**/*.java</include>
                         </includes>
-                        <googleJavaFormat></googleJavaFormat>
-                        <importOrder></importOrder>
-                        <removeUnusedImports></removeUnusedImports>
+                        <googleJavaFormat>
+                            <version>1.36.1</version>
+                        </googleJavaFormat>
+                        <importOrder/>
+                        <removeUnusedImports/>
                     </java>
                     <pom>
                         <includes>

@@ -4499,11 +4499,11 @@ public class TableView extends Composite {
 
     setUndoMenu(); // something changed: change the menu
     switch (ta.getType()) {
-        //
-        // NEW
-        //
+      //
+      // NEW
+      //
 
-        // We created a table item: undo this...
+      // We created a table item: undo this...
       case NewTableRow:
         int[] idx = ta.getCurrentIndex();
         table.remove(idx);
@@ -4519,11 +4519,11 @@ public class TableView extends Composite {
         setRowNums();
         break;
 
-        //
-        // DELETE
-        //
+      //
+      // DELETE
+      //
 
-        // un-Delete the rows at correct location: re-insert
+      // un-Delete the rows at correct location: re-insert
       case DeleteTableRow:
         idx = ta.getCurrentIndex();
         String[][] str = (String[][]) ta.getCurrent();
@@ -4537,11 +4537,11 @@ public class TableView extends Composite {
         setRowNums();
         break;
 
-        //
-        // CHANGE
-        //
+      //
+      // CHANGE
+      //
 
-        // Change the item back to the original row-value.
+      // Change the item back to the original row-value.
       case ChangeTableRow:
         idx = ta.getCurrentIndex();
         String[][] prev = (String[][]) ta.getPrevious();
@@ -4553,10 +4553,10 @@ public class TableView extends Composite {
         }
         break;
 
-        //
-        // POSITION
-        //
-        // The position of a row has changed...
+      //
+      // POSITION
+      //
+      // The position of a row has changed...
       case PositionTableRow:
         int[] curr = ta.getCurrentIndex();
         int[] prevIdx = ta.getPreviousIndex();
@@ -4595,9 +4595,9 @@ public class TableView extends Composite {
 
     setUndoMenu(); // something changed: change the menu
     switch (ta.getType()) {
-        //
-        // NEW
-        //
+      //
+      // NEW
+      //
       case NewTableRow:
         int[] idx = ta.getCurrentIndex();
         String[][] str = (String[][]) ta.getCurrent();
@@ -4610,9 +4610,9 @@ public class TableView extends Composite {
         setRowNums();
         break;
 
-        //
-        // DELETE
-        //
+      //
+      // DELETE
+      //
       case DeleteTableRow:
         idx = ta.getCurrentIndex();
         table.remove(idx);
@@ -4628,9 +4628,9 @@ public class TableView extends Composite {
         setRowNums();
         break;
 
-        //
-        // CHANGE
-        //
+      //
+      // CHANGE
+      //
 
       case ChangeTableRow:
         idx = ta.getCurrentIndex();
@@ -4643,9 +4643,9 @@ public class TableView extends Composite {
         }
         break;
 
-        //
-        // CHANGE POSITION
-        //
+      //
+      // CHANGE POSITION
+      //
       case PositionTableRow:
         int[] currIdx = ta.getCurrentIndex();
         int[] prev = ta.getPreviousIndex();

@@ -2241,7 +2241,7 @@ public abstract class BaseDatabaseMeta implements Cloneable, IDatabase {
     typeName = typeName.toLowerCase();
     try {
       switch (typeName) {
-          // Most dbs expose uuid as "UUID", sql server (native) as "UNIQUEIDENTIFIER"
+        // Most dbs expose uuid as "UUID", sql server (native) as "UNIQUEIDENTIFIER"
         case "uniqueidentifier", "uuid":
           {
             int uuidTypeId = ValueMetaFactory.getIdForValueMeta("UUID");

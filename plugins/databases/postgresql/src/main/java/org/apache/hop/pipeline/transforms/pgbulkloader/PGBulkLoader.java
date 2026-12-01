@@ -348,8 +348,8 @@ public class PGBulkLoader extends BaseTransform<PGBulkLoaderMeta, PGBulkLoaderDa
               // Format the date in the right format.
               //
               switch (data.dateFormatChoices[i]) {
-                  // Pass the data along in the format chosen by the user OR in binary format...
-                  //
+                // Pass the data along in the format chosen by the user OR in binary format...
+                //
                 case PGBulkLoaderMeta.NR_DATE_MASK_PASS_THROUGH:
                   if (valueMeta.isStorageBinaryString()) {
                     pgCopyOut.write((byte[]) valueData);
@@ -361,8 +361,8 @@ public class PGBulkLoader extends BaseTransform<PGBulkLoaderMeta, PGBulkLoaderDa
                   }
                   break;
 
-                  // Convert to a "YYYY-MM-DD" format
-                  //
+                // Convert to a "YYYY-MM-DD" format
+                //
                 case PGBulkLoaderMeta.NR_DATE_MASK_DATE:
                   String dateString = data.dateMeta.getString(valueMeta.getDate(valueData));
                   if (dateString != null) {
@@ -370,8 +370,8 @@ public class PGBulkLoader extends BaseTransform<PGBulkLoaderMeta, PGBulkLoaderDa
                   }
                   break;
 
-                  // Convert to a "YYYY-MM-DD HH:MM:SS.mmm" format
-                  //
+                // Convert to a "YYYY-MM-DD HH:MM:SS.mmm" format
+                //
                 case PGBulkLoaderMeta.NR_DATE_MASK_DATETIME:
                   String dateTimeString = data.dateTimeMeta.getString(valueMeta.getDate(valueData));
                   if (dateTimeString != null) {
@@ -389,8 +389,8 @@ public class PGBulkLoader extends BaseTransform<PGBulkLoaderMeta, PGBulkLoaderDa
               // Format the date in the right format.
               //
               switch (data.dateFormatChoices[i]) {
-                  // Pass the data along in the format chosen by the user OR in binary format...
-                  //
+                // Pass the data along in the format chosen by the user OR in binary format...
+                //
                 case PGBulkLoaderMeta.NR_DATE_MASK_PASS_THROUGH:
                   if (valueMeta.isStorageBinaryString()) {
                     pgCopyOut.write((byte[]) valueData);
@@ -402,8 +402,8 @@ public class PGBulkLoader extends BaseTransform<PGBulkLoaderMeta, PGBulkLoaderDa
                   }
                   break;
 
-                  // Convert to a "YYYY-MM-DD" format
-                  //
+                // Convert to a "YYYY-MM-DD" format
+                //
                 case PGBulkLoaderMeta.NR_DATE_MASK_DATE:
                   String dateString = data.dateMeta.getString(valueMeta.getDate(valueData));
                   if (dateString != null) {
@@ -411,8 +411,8 @@ public class PGBulkLoader extends BaseTransform<PGBulkLoaderMeta, PGBulkLoaderDa
                   }
                   break;
 
-                  // Convert to a "YYYY-MM-DD HH:MM:SS.mmm" format
-                  //
+                // Convert to a "YYYY-MM-DD HH:MM:SS.mmm" format
+                //
                 case PGBulkLoaderMeta.NR_DATE_MASK_DATETIME:
                   String dateTimeString = data.dateTimeMeta.getString(valueMeta.getDate(valueData));
                   if (dateTimeString != null) {
